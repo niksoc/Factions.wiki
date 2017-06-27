@@ -69,7 +69,20 @@ Now we can go ahead and write the logic for our desired features. These will be 
 The events used in the Trade module are - `TradeInitiatedEvent` (sent to initiate a trade between buyer and seller), `PriceDeterminerEvent` (sent to determine the price of an item) `TransactionRequestEvent` & `TransactionEvent`.
 For our purposes, we choose to intercept the first two events and handle them like so:
 * `TradeInitiatedEvent` - Apply the external policy, consuming the event if trade is not allowed
-* `PriceDeterminerEvent` - Apply the internal policy, giving 50% discount to elf-elf trade.
+* `PriceDeterminerEvent` - Apply the internal policy, giving discount in price in same faction trade.
+
+To obtain policy data, use the methods of the FactionSystem by injecting it into your system.
+The API method names of the factionSystem are:
+```
+getFactions
+saveInternalPolicy
+getInternalPolicy
+saveOneWayPolicy
+getOneWayPolicy
+saveTwoWayPolicy
+getTwoWayPolicy
+registerPolicyChangeSubscriber
+```
 
 The system can be found [here](https://github.com/niksoc/TradeFactionIntegration/blob/master/src/main/java/org/terasology/tradeFactionIntegration/TradeFactionIntegrationSystem.java).
 
