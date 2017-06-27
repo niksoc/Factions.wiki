@@ -71,6 +71,9 @@ For our purposes, we choose to intercept the first two events and handle them li
 * `TradeInitiatedEvent` - Apply the external policy, consuming the event if trade is not allowed
 * `PriceDeterminerEvent` - Apply the internal policy, giving discount in price in same faction trade.
 
+
+The system can be found [here](https://github.com/niksoc/TradeFactionIntegration/blob/master/src/main/java/org/terasology/tradeFactionIntegration/TradeFactionIntegrationSystem.java).
+
 To obtain policy data, use the methods of the FactionSystem by injecting it into your system.
 The API method names of the factionSystem are:
 ```
@@ -84,9 +87,7 @@ getTwoWayPolicy
 registerPolicyChangeSubscriber
 ```
 
-The system can be found [here](https://github.com/niksoc/TradeFactionIntegration/blob/master/src/main/java/org/terasology/tradeFactionIntegration/TradeFactionIntegrationSystem.java).
-
-We can also subscribe to changes in other policies by registering an `InternalPolicyChangeSubscriber` or an `ExternalPolicyChangeSubscriber`. Example: 
+We can subscribe to changes in other policies by registering an `InternalPolicyChangeSubscriber` or an `ExternalPolicyChangeSubscriber`. Example: 
 ```java
 public class TradeFactionIntegrationSystem extends BaseComponentSystem {
     @In
