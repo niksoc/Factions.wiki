@@ -9,7 +9,7 @@ For each faction create a prefab like so:
   }
 }
 ```
-Faction names have to be unique. Do not use characters `&` and `>` in the faction names for reasons that will be explained in the next section.
+Faction names have to be unique. Do not use characters `&` and `>` in the faction names for reasons that will be explained in the next section. Factions can be created at runtime using the `createFaction` method of the FactionSystem.
 
 ### Faction configuration
 Instead of having the policies of the factions all start with the same default values, you can specify the policy values that you want in a prefab to introduce some interesting variation. For example:
