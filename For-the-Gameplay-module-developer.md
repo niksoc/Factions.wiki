@@ -36,3 +36,5 @@ Instead of having the policies of the factions all start with the same default v
 }
 ```
 For `TwoWayPolicy`s separate the two faction names with an `&` as shown and for `OneWayPolicy`s separate them with an '>' which also indicates the direction. The `factionDatabase:{}` is used internally and the component should not be used in your code. Only one prefab must contain `factionDatabase:{}`, else the prefabs will be ignored.
+### Faction Membership
+This is specified by the `FactionMemberComponent`. Simply add the component to an entity to make it belong to a faction. Changing `factionMemberComponent.name` will change the faction the entity belongs to.
