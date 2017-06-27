@@ -1,4 +1,3 @@
-Welcome to the Factions wiki!
 # Welcome to the Factions wiki!
 
 The Factions module introduces Factions which represent groups that characters can belong to. The members of a faction share certain characteristics which influence their interactions with each other and with members of other factions.
